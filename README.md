@@ -1,7 +1,7 @@
 
 <div align="center">
   <img
-    src="./Github-Profile-banner.png"
+    src="./Github-Profile-Banner.png"
     width="100%"
     alt="Jyothisri Sai Venkata Kalyani - GitHub Profile Banner"
   />
